@@ -3,7 +3,7 @@
 A MySQL 8.0+ relational database project for managing electronic product purchases, warranty coverage, diagnostic inspections, repair jobs, spare-part usage and supplier inventory.
 
 **Module:** CMP7214 Advanced Databases  
-**Project authors (as listed in the report):** Ndidi Isaac Koseku and Ravindra Tanniru
+**Project authors:** Ndidi Isaac Koseku and Ravindra Tanniru
 
 ## Project overview
 
