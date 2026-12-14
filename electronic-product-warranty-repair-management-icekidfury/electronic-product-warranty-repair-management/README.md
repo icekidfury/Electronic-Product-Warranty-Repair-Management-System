@@ -3,7 +3,7 @@
 A MySQL 8.0+ relational database project for managing electronic product purchases, warranty coverage, diagnostic inspections, repair jobs, spare-part usage and supplier inventory.
 
 **Module:** CMP7214 Advanced Databases  
-**Project authors (as listed in the report):** Ravindra Tanniru and Ndidi Isaac Koseku
+**Project authors (as listed in the report):** Ndidi Isaac Koseku and Ravindra Tanniru
 
 ## Project overview
 
@@ -79,7 +79,7 @@ The supplied academic report is included under `docs/`. It contains the Chen ER 
 
 ## Google Colab launch
 
-After pushing this repository to GitHub, open the notebook in Colab using:
+Open the notebook in Colab using:
 
 `https://colab.research.google.com/github/icekidfury/electronic-product-warranty-repair-management/blob/main/notebooks/Electronic_Product_Warranty_Repair_Management.ipynb`
 
