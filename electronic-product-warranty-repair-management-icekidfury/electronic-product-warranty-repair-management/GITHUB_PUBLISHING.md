@@ -3,7 +3,6 @@
 - GitHub account: https://github.com/icekidfury
 - Repository name: `electronic-product-warranty-repair-management`
 - Repository URL (after creation): https://github.com/icekidfury/electronic-product-warranty-repair-management
-- Clone URL: https://github.com/icekidfury/electronic-product-warranty-repair-management.git
 - Google Colab notebook:
   https://colab.research.google.com/github/icekidfury/electronic-product-warranty-repair-management/blob/main/notebooks/Electronic_Product_Warranty_Repair_Management.ipynb
 
